@@ -5,7 +5,7 @@
    * 图片格式为jpg，jpeg，png，gif，webp，avif
    * 压缩包相关功能仅支持Windows_x64
 2. 首次导入，点击强制重建漫画库，开始扫描库文件夹内的漫画文件，并提取出封面
-3. 如果你需要通过代理才能访问e-hentai或exhentai网站，将你的http代理服务器地址填到设置中，格式类似于 http://127.0.0.1:1081
+3. 如果你需要通过代理才能访问e-hentai或exhentai网站，将你的代理服务器地址填到设置中，格式类似于 http://127.0.0.1:7890, 参考https://github.com/TooTallNate/node-proxy-agent/blob/master/README.md
 4. 等待扫描结束，点击批量获取元数据
    * 如果你拥有exhentai的账号，按以下步骤获取元数据
        1. 使用网页浏览器打开可以正常浏览的exhentai.org页面
