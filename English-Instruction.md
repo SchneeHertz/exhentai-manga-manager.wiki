@@ -1,14 +1,59 @@
 ## Instructions for using the software
 ### Library
-1. In the settings, select the library folder, i.e. the folder where the manga archive or the manga image folder is stored, the requirements for the archive are as follows:
+1. In the settings, select the **Library Folder**, i.e. the folder where the manga archive or the manga image folder is stored, the requirements for the archive are as follows:
    * Supported zip, rar or 7z compression formats(there are some compressed packages because of the encoding reasons will fail to scan, it is recommended to unzip these packages and scan again)
    * Supported jpg, jpeg, png, webp, avif image formats
    * Compression-related functions are only supported on Windows_x64
-2. The first time you import, click Force Rebuild Comic Library to start scanning the comic files in the library folder and extracting the covers
+2. The first time you import, click **Force Rebuild Library** to start scanning the manga files in the library folder and extracting the covers
 3. If you need to use a proxy to access the e-hentai or exhentai website, put your proxy server address into the settings, in a format similar to http://127.0.0.1:7890, Refer to https://github.com/TooTallNate/node-proxy-agent/blob/master/README.md
-4. Wait for the scan to finish and click on Batch Get Metadata
+4. Wait for the scan to finish and click on **Batch Get Metadata**
    * If you have an account with exhentai, follow these steps to get the metadata
        1. Use a web browser to open the exhentai.org page that can be viewed normally
        2. Press F12 to bring up DevTools, switch to the Application page, expand Cookie in the left sidebar, then http://exhentai.org
        3. Copy the values of igneous, ipb_pass_hash, ipb_member_id to the input box of the settings
-       4. Click Batch Get EX Metadata
+       4. Click **Batch Get EX Metadata**
+
+### Handling manga that failed to get metadata
+1. Click on the cover of the manga on the home page to open the details dialog
+2. Click **Edit Tags**
+   * If you have the e-hentai or exhentai page address for that manga, the format is similar to http://exhentai.org/g/12345678/abcd123456
+   * Fill in the eh/ex address input box, click on **Get (EX) Metadata**, then click on the **Show Tags**
+   * If you don't have the page address for the manga, add tags on the right side of the details dialog, then click **Show Tags**
+
+### About Search
+* Click on a tag on the right side of the detail dialog to quickly search for manga containing that tag
+* Enter tags in the input box at the top of the home page, separating multiple tags with spaces, and enclosing tags containing spaces with "" in a format similar to "big breast" maid, then click Search
+* Add - before the search term to exclude it, for example "big breast" -maid or - "big breast" maid
+* Search for _tag-failed_ to display manga that have not gotten metadata correctly, _tagged_ for manga that have gotten metadata, and _non-tag_ for new manga that have not gotten metadata
+* You can search English name, Japanese name, tag, status, category, and file path of manga
+
+### About Reading
+* Click the **Re|ad** button under the cover of the manga on the home page to enter reading mode
+* After setting the default program in the settings page, you can open the manga by clicking on **Read** button at the bottom left of the detail dialog box, I recommend using HoneyView
+* Click on the cover of the detail dialog to open the built-in image viewer
+   * Toggle scrolling mode and single page mode by click in the upper left corner, so on content and thumbnails
+   * Read the manga by scrolling mode, use the mouse wheel to browse, press and hold the right edge of the picture to adjust the width of the picture
+   * Read the manga by single page mode, mouse click on the page left and right, or use the keyboard left and right arrow keys to switch between the next page, up and down to adjust the single page position, Ctrl+up and down to fine-tune the page position
+
+### About the collection
+* Click the **Edit Collection** button on the home page to enter the collection editing page, the left side of the page shows the manga, which can be sorted by the search bar above and paginated below, and the right side of the page shows the existing collections
+* Click the button on the top right corner to create a new collection and save it to exit the collection editing page
+* After selecting an existing collection or creating a new collection, select the manga on the left side to add or remove the manga from the collection
+* Drag the manga list on the right side to adjust the order of the manga in the collection
+* When all manga in a collection are removed, the collection will be deleted when you save it
+* The collection and normal manga will be displayed on the homepage at the same time, distinguished by the collection tag in the upper right corner
+* When searching, if the manga in the collection meet the search criteria, the collection will be displayed
+* When sorting, the information of the last manga in the collection will prevail
+
+### Other
+* The rating of E-hentai is displayed on the bottom side of the manga cover on the homepage, and can be changed.
+* Manga can be bookmarked by clicking the star on the manga cover
+* Right click on the manga cover can perform some functions in the detail dialog, such as get metadata, open manga directory, hide and delete manga, etc.
+* You can sort the manga on the home page by collection, bookmark, hide, add time, upload time, and rating
+* Click the title of the detail dialog to jump to the E-hentai web page
+* You can choose the default display of comments in the settings and switch the temporary display in the lower left button.
+* The **Hide Manga** button on the bottom left of the detail dialog box toggles whether the manga is displayed on the home page or not, and the hidden manga can be viewed by sorting "hidden only".
+* The data files of the portable version are stored in the root of the program folder, you can transfer the existing data in the Roaming/program name folder (move cover folder, setting.json, bookList.json, collectionList.json files), after the transfer, you need to perform a manual scan to refresh the cover paths
+* You can export the metadata archive of the library based on the manga file Hash in the settings, and import the archive after transferring the manga library, or moving the files in the library.
+* Right-click shortcut menu at cover, title, content and comments of the manga
+* Click on the button on the left side of the search bar to open the folder tree and select subfolders to browse
