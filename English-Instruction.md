@@ -12,6 +12,10 @@
        2. Press F12 to bring up DevTools, switch to the Application page, expand Cookie in the left sidebar, then http://exhentai.org
        3. Copy the values of igneous, ipb_pass_hash, ipb_member_id to the input box of the settings
        4. Click **BatchGetExMetadata**
+5. Support importing EX overall metadata database backup, [download link](https://sukebei.nyaa.si/view/3661732)
+   * If the library scan is before updating to 1.4.0, you need to perform **patchLocalMeta** first
+   * In Settings - Advanced, **Import from Sqlite**, select the downloaded and unzipped api_dump.sqlite file, and refer to the database download page for timeliness
+
 
 ### Handling manga that failed to get metadata
 1. Click on the cover of the manga on the home page to open the details dialog
