@@ -62,3 +62,4 @@
 * You can **Export** the metadata archive of the library based on the manga file Hash in the settings, and **Import** the archive after transferring the manga library or moving the files in the library.
 * Right-click shortcut menu at cover, title, content and comments of the manga
 * Click on the button on the left side of the search bar to open the folder tree view and select subfolders to browse
+* The advanced settings can be set to use regular expressions to exclude files you don't want in the library. Regular expressions are useful but painful, so I hope you don't have to use this feature
