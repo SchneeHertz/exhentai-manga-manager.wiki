@@ -52,7 +52,7 @@
 
 ### Other
 * The rating of E-hentai is displayed on the bottom side of the manga cover on the homepage, and can be changed
-* Manga can be bookmarked by clicking the star on the manga cover
+* Manga can be bookmarked by clicking the bookmark icon on the manga cover
 * Right click on the manga cover can perform some functions in the detail dialog, such as get metadata, open manga directory, hide and delete manga, etc
 * You can sort the manga on the home page by collection, bookmark, hide, add time, upload time, and rating
 * Click the title of the detail dialog to jump to the E-hentai web page
