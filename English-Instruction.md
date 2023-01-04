@@ -22,7 +22,7 @@
 1. Click on the cover of the manga on the home page to open the details dialog
 2. Click **Edit Tag**
    * If you have the e-hentai or exhentai page address for that manga, the format is similar to http://exhentai.org/g/12345678/abcd123456
-   * Fill in the eh/ex address input box, click on **Get (EX) Metadata**, then click on the **Show Tag**
+   * Fill in the eh/ex address input box, click on **Get Tag by Url**, then click on the **Show Tag**
    * If you don't have the page address for the manga, add tags on the right side of the details dialog, then click **Show Tag**
 
 ### About Search
