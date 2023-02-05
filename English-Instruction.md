@@ -13,6 +13,7 @@
        3. Copy the values of igneous, ipb_pass_hash, ipb_member_id to the input box of the settings
        4. Click **BatchGetExMetadata**
 5. Support importing EX overall metadata database backup, [download link](https://sukebei.nyaa.si/view/3661732)
+   * If you have a large library, it is recommended to perform this step before BatchGetMetadata for the first time
    * If the library scan is before updating to 1.4.0, you need to perform **patchLocalMeta** first
    * In Settings - Advanced, **Import from Sqlite**, select the downloaded and unzipped api_dump.sqlite file, and refer to the database download page for timeliness
 6. When a new manga is added to the library folder, click Settings, **Manual Scan** to update the library
@@ -24,10 +25,12 @@
    * If you have the e-hentai or exhentai page address for that manga, the format is similar to http://exhentai.org/g/12345678/abcd123456
    * Fill in the eh/ex address input box, click on **Get Tag by Url**, then click on the **Show Tag**
    * If you don't have the page address for the manga, add tags on the right side of the details dialog, then click **Show Tag**
+3. Usually, manga downloaded with EH's Archive Download function can automatically get the metadata by the default matching method, while manga downloaded by other methods have matching failure
 
 ### About Search
 * Click on a tag on the right side of the detail dialog to quickly search for manga containing that tag
 * Enter tags in the input box at the top of the home page, separating multiple tags with spaces, and enclosing tags containing spaces with "" in a format similar to "big breast" maid, then click Search
+* Can be prefixed to the tag with the category, such as f:"big breasts", m:"condom"
 * Add - before the search term to exclude it, for example "big breast" -maid or - "big breast" maid
 * Search for _tag-failed_ to display manga that have not gotten metadata correctly, _tagged_ for manga that have gotten metadata, and _non-tag_ for new manga that have not gotten metadata
 * You can search English name, Japanese name, tag, status, category, and file path of manga
@@ -39,6 +42,7 @@
    * Toggle scrolling mode and single page mode by click in the upper left corner, so on content and thumbnails
    * Read the manga by scrolling mode, use the mouse wheel to browse, press and hold the right edge of the picture to adjust the width of the picture
    * Read the manga by single page mode, mouse click on the page left and right, or use the keyboard left and right arrow keys to switch between the next page, up and down to adjust the single page position, Ctrl+up and down to fine-tune the page position
+* In double page mode, press / to insert an empty page in the current page, or to cancel the previously inserted empty page, thus adjusting the sorting of the double pages
 
 ### About the collection
 * Click the **EditCollection** button on the home page to enter the collection editing page, the left side of the page shows the manga, which can be sorted by the search bar above and paginated below, and the right side of the page shows the existing collections
