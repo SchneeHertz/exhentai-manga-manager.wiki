@@ -34,6 +34,7 @@
 * Add - before the search term to exclude it, for example "big breast" -maid or - "big breast" maid
 * Search for _tag-failed_ to display manga that have not gotten metadata correctly, _tagged_ for manga that have gotten metadata, and _non-tag_ for new manga that have not gotten metadata
 * You can search English name, Japanese name, tag, status, category, and file path of manga
+* In the settings to turn on or off the advanced search box, support for English and Chinese tags, support for multiple tags, but there are still unresolved problem
 
 ### About Reading
 * Click the **Re|ad** button under the cover of the manga on the home page to enter reading mode
