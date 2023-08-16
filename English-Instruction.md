@@ -17,6 +17,7 @@
    * If the library scan is before updating to 1.4.0, you need to perform **patchLocalMeta** first
    * In Settings - Advanced, **Import from Sqlite**, select the downloaded and unzipped api_dump.sqlite file, and refer to the database download page for timeliness
 6. When a new manga is added to the library folder, click Settings, **Manual Scan** to update the library
+7. If you have more than one library folder, you can use [LSE](https://schinagl.priv.at/nt/hardlinkshellext/linkshellextension.html#Download) or the system's built-in [mklink](https://learn.microsoft.com/zh-cn/windows-server/administration/windows-commands/mklink) command to create symbolic links, connecting the other library folders to one of them. This enables efficient management of multiple libraries.
 
 
 ### Handling manga that failed to get metadata
