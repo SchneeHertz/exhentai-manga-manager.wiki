@@ -62,12 +62,10 @@ Global shortcuts display the menu bar when `Alt` is pressed, and the shortcuts f
 * `PageDown` In detail pages and built-in readers, jump to next comic book 
 * `PageUp` In detail pages and built-in readers, jump to previous comic book 
 * Built-in Reader Shortcuts:  
-   * `→` Next page in single-page and double-page mode  
-   * `←` Previous page in single-page and double-page mode  
-   * `↓` Next page in single-page and double-page mode; scroll down approximately one page in scroll mode  
-   * `Ctrl`+`↓` Scroll down approximately one-tenth of a page in scroll mode  
-   * `↑` Previous page in single-page and double-page mode; scroll up approximately one page in scroll mode  
-   * `Ctrl`+`↑` Scroll up approximately one-tenth of a page in scroll mode  
+   * `→`/`↓`: Next page in single-page and double-page mode, scroll down approximately one page in scroll mode.
+   * `Ctrl`+`↓`/`Ctrl`+`→`: Scroll down approximately one-tenth of a page in scroll mode.
+   * `←`/`↑`: Previous page in single-page and double-page mode, scroll up approximately one page in scroll mode.
+   * `Ctrl`+`↑`/`Ctrl`+`=→`: Scroll up approximately one-tenth of a page in scroll mode.
    * `Home` Jump to first page in all modes   
    * `End` Jump to last page in all modes   
    * `/` Insert an empty page at current position or cancel previously inserted empty pages in double-page mode, adjusting the order of double pages accordingly
