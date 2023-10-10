@@ -33,6 +33,7 @@
 * Enter tags in the input box at the top of the home page, separating multiple tags with spaces, and enclosing tags containing spaces with "" in a format similar to "big breast" maid, then click Search
 * Can be prefixed to the tag with the category, such as f:"big breasts", m:"condom"
 * Add - before the search term to exclude it, for example "big breast" -maid or - "big breast" maid
+* Add ~ before the search term to include additional results. For example, a b ~c will search for manga that satisfy (a and b) or c.
 * Search for _tag-failed_ to display manga that have not gotten metadata correctly, _tagged_ for manga that have gotten metadata, and _non-tag_ for new manga that have not gotten metadata
 * You can search English name, Japanese name, tag, status, category, and file path of manga
 * In the settings to turn on or off the advanced search box, support for English and Chinese tags, support for multiple tags, but there are still unresolved problem
