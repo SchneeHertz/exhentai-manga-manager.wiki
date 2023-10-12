@@ -66,7 +66,7 @@ Global shortcuts display the menu bar when `Alt` is pressed, and the shortcuts f
    * `→`/`↓` Next page in single-page and double-page mode, scroll down approximately one page in scroll mode.
    * `Ctrl`+`↓`/`Ctrl`+`→` Scroll down approximately one-tenth of a page in scroll mode.
    * `←`/`↑` Previous page in single-page and double-page mode, scroll up approximately one page in scroll mode.
-   * `Ctrl`+`↑`/`Ctrl`+`=→` Scroll up approximately one-tenth of a page in scroll mode.
+   * `Ctrl`+`↑`/`Ctrl`+`←` Scroll up approximately one-tenth of a page in scroll mode.
    * `WheelUp` Previous page in single-page and double-page mode
    * `WheelDown` Next page in single-page and double-page mode
    * `Home` Jump to first page in all modes   
