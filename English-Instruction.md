@@ -46,32 +46,6 @@
    * Read the manga by scrolling mode, use the mouse wheel to browse, press and hold the right edge of the picture to adjust the width of the picture
    * Read the manga by single/double page mode, mouse click on the page left and right to switch between the next page
 
-### Keyboard Shortcuts
-Global shortcuts display the menu bar when `Alt` is pressed, and the shortcuts for the built-in reader only work on the built-in reader page.
-* `Esc`/`MouseButton3` Close current interface
-* `Ctrl`+`E` Open settings
-* `Ctrl`+`Q` Quit application
-* `Ctrl`+`L`/`F6` Focus on search bar
-* `Ctrl`+`S` Randomly sort current page of comics
-* `Ctrl`+`+`/`Ctrl`+`=`/`Ctrl`+`WheelUp` Increase zoom level
-* `Ctrl`+`-`/`Ctrl`+`WheelDown` Decrease zoom level
-* `Ctrl`+`0` Reset zoom level 
-* `F11` Switch to full screen mode 
-* `Ctrl`+`M` Minimize application
-* `F1` Open About page 
-
-* `PageDown` In detail pages and built-in readers, jump to next comic book 
-* `PageUp` In detail pages and built-in readers, jump to previous comic book 
-* Built-in Reader Shortcuts:  
-   * `→`/`↓` Next page in single-page and double-page mode, scroll down approximately one page in scroll mode.
-   * `Ctrl`+`↓`/`Ctrl`+`→` Scroll down approximately one-tenth of a page in scroll mode.
-   * `←`/`↑` Previous page in single-page and double-page mode, scroll up approximately one page in scroll mode.
-   * `Ctrl`+`↑`/`Ctrl`+`←` Scroll up approximately one-tenth of a page in scroll mode.
-   * `WheelUp` Previous page in single-page and double-page mode
-   * `WheelDown` Next page in single-page and double-page mode
-   * `Home` Jump to first page in all modes   
-   * `End` Jump to last page in all modes   
-   * `/` Insert an empty page at current position or cancel previously inserted empty pages in double-page mode, adjusting the order of double pages accordingly
 
 ### About the collection
 * Click the **EditCollection** button on the home page to enter the collection editing page, the left side of the page shows the manga, which can be sorted by the search bar above and paginated below, and the right side of the page shows the existing collections
