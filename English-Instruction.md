@@ -71,5 +71,6 @@
 * Click on the button on the left side of the search bar to open the folder tree view and select subfolders to browse
 * The advanced settings can be set to use regular expressions to exclude files you don't want in the library. Regular expressions are useful but painful, so I hope you don't have to use this feature
 * An example of **Exclude File**: ```.*(?<!.zip)$```: excludes all files with a non-zip suffix
+* When using file name search, you can define the parts of the file name that need to be trimmed, ```\s*(\[[^\]]*\]|\([^\)]*\)|【[^】]*】|（[^）]*）)\s*```, this regular expression can trim the parts included in []，()，【】,（）in the file name.
 * If you need to add multiple libraries to the software, you can use mklink to link multiple library folders to a single folder, and then add this folder to the software
 * The menu bar is initially concealed, and pressing Alt will toggle its visibility.
