@@ -65,7 +65,7 @@
 * Click the title of the detail dialog to jump to the E-hentai web page
 * You can choose the default display of comments in the settings and switch the temporary display in the lower left button
 * The **Hide Manga** button on the bottom left of the detail dialog box toggles whether the manga is displayed on the home page or not, and the hidden manga can be viewed by sorting "hidden only"
-* The data files of the portable version are stored in the root of the software folder, you can transfer the existing data in the Roaming/software name folder (move cover folder, setting.json, bookList.json, collectionList.json files), after the transfer, you need to perform a **Manual Scan** to refresh the cover paths
+* The data files of the portable version are stored in the root of the software folder, you can transfer the existing data in the Roaming/software name folder (move cover folder, setting.json, database.sqlite, metadata.sqlite, collectionList.json files), after the transfer, you need to perform a **Manual Scan** to refresh the cover paths
 * You can **Export** the metadata archive of the library based on the manga file Hash in the settings, and **Import** the archive after transferring the manga library or moving the files in the library.
 * Right-click shortcut menu at cover, title, content and comments of the manga
 * Click on the button on the left side of the search bar to open the folder tree view and select subfolders to browse
