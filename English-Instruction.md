@@ -3,7 +3,6 @@
 1. In the settings, select the **Library Folder**, i.e. the folder where the manga archive or the manga image folder is stored, the requirements for the archive are as follows:
    * Supported zip, rar or 7z compression formats(there are some compressed packages because of the encoding reasons will fail to scan, it is recommended to unzip these packages and scan again)
    * Supported jpg, jpeg, png, webp, avif image formats
-   * Compression-related functions are only supported on Windows_x64
 2. The first time you import, click **Manual Scan**(🔄 at the top of main page) to start scanning the manga files in the library folder and extracting the covers
 3. If you need to use a proxy to access the e-hentai or exhentai website, put your proxy server address into the settings, in a format similar to http://127.0.0.1:7890, Refer to https://github.com/TooTallNate/node-proxy-agent/blob/master/README.md
 4. Wait for the scan to finish and click on **BatchGetMetadata**(🔽 at the top of main page)
@@ -36,7 +35,6 @@
 * Add ~ before the search term to include additional results. For example, a b ~c will search for manga that satisfy (a and b) or c.
 * Search for _tag-failed_ to display manga that have not gotten metadata correctly, _tagged_ for manga that have gotten metadata, and _non-tag_ for new manga that have not gotten metadata
 * You can search English name, Japanese name, tag, status, category, and file path of manga
-* In the settings to turn on or off the advanced search box, support for English and Chinese tags, support for multiple tags, but there are still unresolved problem
 
 ### About Reading
 * Click the **Re|ad** button under the cover of the manga on the home page to enter reading mode
@@ -49,7 +47,7 @@
 
 ### About the collection
 * Click the **EditCollection** button on the home page to enter the collection editing page, the left side of the page shows the manga, which can be sorted by the search bar above and paginated below, and the right side of the page shows the existing collections
-* Click the button on the top right corner to create a new collection and save it to exit the collection editing page
+* In the upper right corner, there are buttons for **Create Collection**, **Rename/Delete Collection**, **Save**, and **Exit Directly**
 * After selecting an existing collection or creating a new collection, select the manga on the left side to add or remove the manga from the collection
 * Drag the manga list on the right side to adjust the order of the manga in the collection
 * When all manga in a collection are removed, the collection will be deleted when you save it
@@ -72,5 +70,5 @@
 * The advanced settings can be set to use regular expressions to exclude files you don't want in the library. Regular expressions are useful but painful, so I hope you don't have to use this feature
 * An example of **Exclude File**: ```.*(?<!.zip)$```: excludes all files with a non-zip suffix
 * When using file name search, you can define the parts of the file name that need to be trimmed, ```\s*(\[[^\]]*\]|\([^\)]*\)|【[^】]*】|（[^）]*）)\s*```, this regular expression can trim the parts included in []，()，【】,（）in the file name.
-* If you need to add multiple libraries to the software, you can use mklink to link multiple library folders to a single folder, and then add this folder to the software
+* If you need to add multiple libraries to the software, you can use [LSE](https://schinagl.priv.at/nt/hardlinkshellext/linkshellextension.html#Download) or [mklink](https://learn.microsoft.com/zh-cn/windows-server/administration/windows-commands/mklink) to link multiple library folders to a single folder, and then add this folder to the software
 * The menu bar is initially concealed, and pressing Alt will toggle its visibility.
