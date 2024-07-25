@@ -28,21 +28,23 @@
 3. Usually, manga downloaded with EH's Archive Download function can automatically get the metadata by the default matching method, while manga downloaded by other methods have matching failure
 
 ### About Search
-* Click on a tag on the right side of the detail dialog to quickly search for manga containing that tag
-* Enter tags in the input box at the top of the home page, separating multiple tags with spaces, and enclosing tags containing spaces with "" in a format similar to "big breast" maid, then click Search
-* Can be prefixed to the tag with the category, such as f:"big breasts", m:"condom"
-* Add - before the search term to exclude it, for example "big breast" -maid or - "big breast" maid
-* Add ~ before the search term to include additional results. For example, a b ~c will search for manga that satisfy (a and b) or c.
-* Search for _tag-failed_ to display manga that have not gotten metadata correctly, _tagged_ for manga that have gotten metadata, and _non-tag_ for new manga that have not gotten metadata
-* You can search English name, Japanese name, tag, status, category, and file path of manga
+* Click on the label on the right side of the detailed dialog box to quickly search for manga containing that label.
+* Enter tags in the input box at the top of the homepage, separating multiple tags with spaces. Tags containing spaces should be enclosed in "", formatted like `"big breast" maid`, and then click search.
+* You can add categories before tags, such as `f:"big breasts"`, `female:"pantyhose"$`, `m:"condom"`.
+* Add a - before search terms to exclude them, for example `"big breast" -maid` or `-"big breast" maid`.
+* Add a ~ before search terms to include additional results; for example, a b ~c will search for manga that satisfy (a and b) or c.
+* Searching for `tag-failed` will display manga that failed to retrieve metadata correctly, while `tagged` refers to those with retrieved metadata, and `non-tag` indicates newly added manga without retrieved metadata.
+* You can search by comic's English name, Japanese name, tags, status, category, or file path.
+* Searching for `pageDiff` can find manga where the local file page count differs significantly from the metadata page count.
+* Use formats like `:mtime>2024-06-20` to search for manga from specific times. It supports three types of time markers: mtime (file modification time), atime (the time when the comic was added to the library), ptime (upload time of comic in metadata).
 
 ### About Reading
 * Click the **Re|ad** button under the cover of the manga on the home page to enter reading mode
 * After setting the image viewer program in the settings page, you can open the manga by clicking on **Read** button at the bottom left of the detail dialog box, I recommend using HoneyView, [OpenComic](https://github.com/ollm/OpenComic)
 * Clicking on the cover of the detailed dialog box can open the built-in image browser, left-click to enter reading mode, right-click to enter thumbnail mode.
   * Switch reading mode, single or double page view, and image adaptation method in the upper left corner.
-  * Read comics by scrolling like a scroll, browse using the mouse wheel, hold down the right edge of an image to adjust its width.
-  * Read comics in single or double page view mode, click on pages to flip left or right with a mouse or use arrow keys.
+  * Read manga by scrolling like a scroll, browse using the mouse wheel, hold down the right edge of an image to adjust its width.
+  * Read manga in single or double page view mode, click on pages to flip left or right with a mouse or use arrow keys.
 
 
 ### About the collection
