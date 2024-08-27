@@ -16,3 +16,6 @@ A: 检查设置的cookie各个字段与网页浏览器的cookie是否一致
 #### Q: 打开软件后没有出现窗口，任务管理器中有进程，`%AppData%/exhentai-manga-manager` 文件夹中的 log.txt 内容包括 `Error: SQLITE_NOTADB`
 A: 删除 `%AppData%/exhentai-manga-manager` 文件夹中的 metadata.sqlite , kill掉任务管理器中的相关进程，再打开软件
 
+#### Q: 除了现有的元数据来源网站，是否可以添加更多的来源
+A: 暂时没有计划
+
