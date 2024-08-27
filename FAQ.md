@@ -1,3 +1,6 @@
+#### Q: 如何设置代理服务器
+A: 如果你使用Clash，确认主页的端口，一般为7890，则填`http://localhost:7890`。其他类型的代理软件，请确认是否启用了http代理或socket5代理，然后按类似格式填写
+
 #### Q: 如何管理多个库文件夹？
 A: 可以将多个文件夹通过符号链接链接到一个库文件夹下，使用mklink或者LSE都可以，参考[issue 61](https://github.com/SchneeHertz/exhentai-manga-manager/issues/61)
 
