@@ -18,6 +18,10 @@
 6. When a new manga is added to the library folder, click **Manual Scan** to update the library
 7. If you have more than one library folder, you can use [LSE](https://schinagl.priv.at/nt/hardlinkshellext/linkshellextension.html#Download) or the system's built-in [mklink](https://learn.microsoft.com/zh-cn/windows-server/administration/windows-commands/mklink) command to create symbolic links, connecting the other library folders to one of them. This enables efficient management of multiple libraries.
 
+### Manually Get Metadata
+1. Right-click on the cover on the homepage, or click **Get Metadata Manually** on the details page.
+2. Choose an appropriate metadata source (sha1 refers to matching through image fingerprints, keyword refers to searching via the search box).
+3. Search and select a suitable entry; you can navigate to the search results page for manual confirmation.
 
 ### Handling manga that failed to get metadata
 1. Click on the cover of the manga on the home page to open the details dialog
