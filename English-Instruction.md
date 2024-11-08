@@ -31,7 +31,7 @@
    * If you don't have the page address for the manga, add tags on the right side of the details dialog, then click **Show Tag**
 3. Usually, manga downloaded with EH's Archive Download function can automatically get the metadata by the default matching method, while manga downloaded by other methods have matching failure
 
-### About Search
+### Search
 * Click on the label on the right side of the detailed dialog box to quickly search for manga containing that label.
 * Enter tags in the input box at the top of the homepage, separating multiple tags with spaces. Tags containing spaces should be enclosed in "", formatted like `"big breast" maid`, and then click search.
 * You can add categories before tags, such as `f:"big breasts"`, `female:"pantyhose"$`, `m:"condom"`.
@@ -42,7 +42,7 @@
 * Searching for `pageDiff` can find manga where the local file page count differs significantly from the metadata page count.
 * Use formats like `:mtime>2024-06-20` to search for manga from specific times. It supports three types of time markers: mtime (file modification time), atime (the time when the comic was added to the library), ptime (upload time of comic in metadata).
 
-### About Reading
+### Reading
 * Click the **Re|ad** button under the cover of the manga on the home page to enter reading mode
 * After setting the image viewer program in the settings page, you can open the manga by clicking on **Read** button at the bottom left of the detail dialog box, I recommend using HoneyView, [OpenComic](https://github.com/ollm/OpenComic)
 * Clicking on the cover of the detailed dialog box can open the built-in image browser, left-click to enter reading mode, right-click to enter thumbnail mode.
@@ -51,7 +51,7 @@
   * Read manga in single or double page view mode, click on pages to flip left or right with a mouse or use arrow keys.
 
 
-### About the collection
+### Collection
 * Click the **EditCollection** button on the home page to enter the collection editing page, the left side of the page shows the manga, which can be sorted by the search bar above and paginated below, and the right side of the page shows the existing collections
 * In the upper right corner, there are buttons for **Create Collection**, **Rename/Delete Collection**, **Save**, and **Exit Directly**
 * After selecting an existing collection or creating a new collection, select the manga on the left side to add or remove the manga from the collection
@@ -60,6 +60,10 @@
 * The collection and normal manga will be displayed on the homepage at the same time, distinguished by the collection tag in the upper right corner
 * When searching, if the manga in the collection meet the search criteria, the collection will be displayed
 * When sorting, the information of the last manga in the collection will prevail
+
+### Batch Operations
+* Click on the **Manage Tag** on the homepage to enter the batch metadata editing interface, which is similar to the collection editing interface.
+* To add new tags, you need to do so on the detail page of any comic. The category characters for tags can be: \w\d一-龟, and the characters allowed for tags are: - ._()\w\d一-龟
 
 ### Other
 * The rating of E-hentai is displayed on the bottom side of the manga cover on the homepage, and can be changed
