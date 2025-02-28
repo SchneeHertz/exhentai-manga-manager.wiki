@@ -7,3 +7,4 @@ In version 1.6.0 and later, you can enable LAN browsing by opening **Settings**-
 - When prompted by a firewall warning, make sure to allow access. If the service does not work properly, check firewall rules.
 - This service is intended for LAN browsing only, it was designed to allow only one client (including desktop and Android) to run at a time and cannot be used to provide external services.
 - The service is minimally compatible with LANraragi plugins, no additional features will be added or modified unless they are critical issues
+- The option "Latest - Sort by Namespace" on the LANraragi plugin settings page determines how comics are sorted in the homepage "Recently Updated" tab. The currently supported values are `date_added`, `date_modified`, `date_posted`, `size`, `rating`, `read_count`, and `random`. By default, 400 items are loaded on the homepage; to load all comics, append `_all` to this setting's value, such as `date_added_all`.
