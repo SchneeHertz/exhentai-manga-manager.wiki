@@ -44,7 +44,7 @@
 
 ### Reading
 * Click the **Re|ad** button under the cover of the manga on the home page to enter reading mode
-* After setting the image viewer program in the settings page, you can open the manga by clicking on **Read** button at the bottom left of the detail dialog box, I recommend using HoneyView, [OpenComic](https://github.com/ollm/OpenComic)
+* When setting the **External Reader** on the settings page, you can click the button in the bottom left corner of the details dialog, or use the middle mouse button to click the cover to open the manga
 * Clicking on the cover of the detailed dialog box can open the built-in image browser, left-click to enter reading mode, right-click to enter thumbnail mode.
   * Switch reading mode, single or double page view, and image adaptation method in the upper left corner.
   * Read manga by scrolling like a scroll, browse using the mouse wheel, hold down the right edge of an image to adjust its width.
